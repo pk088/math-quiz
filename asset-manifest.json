@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/math-quiz/static/css/main.9f588b02.css",
+    "main.js": "/math-quiz/static/js/main.3b996f18.js",
+    "index.html": "/math-quiz/index.html",
+    "main.9f588b02.css.map": "/math-quiz/static/css/main.9f588b02.css.map",
+    "main.3b996f18.js.map": "/math-quiz/static/js/main.3b996f18.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9f588b02.css",
+    "static/js/main.3b996f18.js"
+  ]
+}
